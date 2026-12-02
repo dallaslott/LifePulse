@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25T17:56:51.490Z",
-  "nextReview": "2026-12-02",
+  "updatedAt": "2026-12-02T04:25:11.531Z",
+  "nextReview": "2026-12-09",
   "methodology": "Values are nominal U.S. dollars. Birth-year values use the closest published annual observation or interpolation between published anchors. Labels distinguish medians, averages, and estimates.",
   "metrics": {
     "homePrice": {
