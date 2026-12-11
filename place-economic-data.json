@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:55:04.523Z",
-  "nextReview": "2026-12-11",
+  "updatedAt": "2026-12-11T00:04:41.765Z",
+  "nextReview": "2026-12-18",
   "populationLatestYear": 2024,
   "incomeLatestYear": 2025,
   "places": {
@@ -588864,6 +588864,6 @@
     "Census 2020: 31,909 places",
     "Census 2025 retained (HTTP 404)",
     "Census 2024: 32,330 places",
-    "BEA county income: 3,149 counties through 2025"
+    "BEA retained (BEA: The Dataset requested is currently disabled - try again later.)"
   ]
 }
